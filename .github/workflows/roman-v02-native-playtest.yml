@@ -1,0 +1,44 @@
+name: Roman V02 native MOD playtest
+on:
+  push:
+    branches: [feat/roman-atlas-v02-playtest]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: roman-v02-build-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Dependencies
+        run: |
+          python -m pip install pillow
+          npm install --no-save playwright
+      - name: Build ONLY manually curated V02 frames into native ROMAN.SPR and STD.SET
+        run: python tools/build_roman_v02_playtest.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: roman-v02-native-sprite-playtest
+          path: mod/roman-v02-preview/
+          if-no-files-found: error
+      - name: Smoke test both game modes and all 17 VFS archives
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/roman-v02-playtest.log 2>&1 &
+          node tools/test-roman-v02-mod.mjs
+      - name: Store tested native files and diagnostics in review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mod/roman-v02-preview mod/roman-atlas-v02-study/candidates
+          git diff --cached --quiet || git commit -m "assets(roman): native V02 playtest images and verified archives [skip ci]"
+          git push origin HEAD:$GITHUB_REF_NAME

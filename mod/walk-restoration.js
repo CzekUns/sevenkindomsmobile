@@ -9,14 +9,20 @@
   // Production opt-in: /mod/?roman_test=1 mounts only the experimental
   // Roman walking frames plus their matching SFRAME table. Ordinary /mod/
   // remains byte-for-byte identical in all sprites and game saves.
-  const romanPreview = new URLSearchParams(window.location.search).get("roman_test")==="1";
+  const params=new URLSearchParams(window.location.search);
+  // New V02 visual test is STRICTLY opt-in. The old roman_test route and
+  // ordinary MOD continue to load their previously verified native assets.
+  const romanAtlasV02=params.get("roman_v02")==="1";
+  const romanPreview=!romanAtlasV02 && params.get("roman_test")==="1";
   const items=[["/data/RESOURCE/STD.SET","STD.SET",
+      romanAtlasV02 ? "roman-v02-preview/STD.SET" :
       romanPreview ? "roman-preview/STD.SET" : "god-shadow-candidate/STD.SET"],
     ...races.map(name=>["/data/SPRITE/"+name+".SPR",name+".SPR",
+      romanAtlasV02 && name==="ROMAN" ? "roman-v02-preview/ROMAN.SPR" :
       romanPreview && name==="ROMAN" ? "roman-preview/ROMAN.SPR"
-                                   : "sprite-restoration-candidate/"+name+".SPR"]),
+                                  : "sprite-restoration-candidate/"+name+".SPR"]),
     ...gods.map(name=>["/data/SPRITE/"+name+".SPR",name+".SPR","god-shadow-candidate/"+name+".SPR"])];
-  const state={status:"pending",loaded:0,total:items.length,error:null,romanPreview};
+  const state={status:"pending",loaded:0,total:items.length,error:null,romanPreview,romanAtlasV02};
   window.SevenKingdomsRestoredWalk=state;
   let inFlight;
   const u32=(a,at)=>new DataView(a.buffer,a.byteOffset,a.byteLength).getUint32(at,true);

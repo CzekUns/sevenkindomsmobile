@@ -1,0 +1,370 @@
+{
+  "source": "PR22 atlas-v02-review.png + approved roman-D3-F01-indexed-candidate.png",
+  "explicitlyMappedFrames": 25,
+  "romanTotalFrames": 238,
+  "uniqueMappedBitmaps": 25,
+  "unchangedRomanFrames": 213,
+  "otherCivAndDeityTablesUntouched": true,
+  "modes": {
+    "S": 8,
+    "M D3": 6,
+    "G D3": 5,
+    "GM D3": 6
+  },
+  "limitations": [
+    "NOT complete 256-cell atlas",
+    "generated poses repeat",
+    "motion and combat fidelity unapproved",
+    "A1/A2 and other directions retain original art",
+    "manual review required, do not merge legacy PR22"
+  ],
+  "mapping": [
+    {
+      "frameId": 9280,
+      "action": "S",
+      "direction": 0,
+      "source": [
+        1,
+        1
+      ],
+      "w": 31,
+      "h": 56,
+      "x": -6,
+      "y": -25,
+      "sha256": "f7b30bf78e0440c2741a3f71d067e70e94ccc81988651fba9c0b04e3fffc1294"
+    },
+    {
+      "frameId": 9281,
+      "action": "S",
+      "direction": 1,
+      "source": [
+        1,
+        2
+      ],
+      "w": 34,
+      "h": 56,
+      "x": 8,
+      "y": -27,
+      "sha256": "b24080755caddba0a9220399421c0b4531a81067e267ee474466de824687220e"
+    },
+    {
+      "frameId": 9279,
+      "action": "S",
+      "direction": 2,
+      "source": [
+        1,
+        3
+      ],
+      "w": 39,
+      "h": 56,
+      "x": -10,
+      "y": -24,
+      "sha256": "1a018e2f729e559e17d7c7be7b95f9e5dffc8e7d42bf1e7521db2e8280bc3c2e"
+    },
+    {
+      "frameId": 9284,
+      "action": "S",
+      "direction": 3,
+      "source": [
+        1,
+        4
+      ],
+      "w": 30,
+      "h": 57,
+      "x": -4,
+      "y": -21,
+      "sha256": "635e699e1f7b246cb5007d49cc7a2eb60753eae380a02bb3d645ef56512b575f"
+    },
+    {
+      "frameId": 9283,
+      "action": "S",
+      "direction": 4,
+      "source": [
+        1,
+        5
+      ],
+      "w": 36,
+      "h": 56,
+      "x": -6,
+      "y": -21,
+      "sha256": "645e5c99739215759bfbc4d520ca646d74d0582a64d06887720b122e8788dc39"
+    },
+    {
+      "frameId": 9285,
+      "action": "S",
+      "direction": 5,
+      "source": [
+        1,
+        6
+      ],
+      "w": 27,
+      "h": 56,
+      "x": 8,
+      "y": -20,
+      "sha256": "5bbf4b11c81f735596b520c645a87142887434f1b6dd888eca9326dba09dc5de"
+    },
+    {
+      "frameId": 9286,
+      "action": "S",
+      "direction": 6,
+      "source": [
+        1,
+        7
+      ],
+      "w": 41,
+      "h": 54,
+      "x": 3,
+      "y": -22,
+      "sha256": "6587c062d0a9da580f170cd66da391755a651ebb2dda62d64e9b0f8f94fff479"
+    },
+    {
+      "frameId": 9282,
+      "action": "S",
+      "direction": 7,
+      "source": [
+        1,
+        8
+      ],
+      "w": 29,
+      "h": 55,
+      "x": -7,
+      "y": -26,
+      "sha256": "5b1cc6a7478490cba4d32a73013b725c9590754b5253c02dbcc1081639736c0a"
+    },
+    {
+      "frameId": 9067,
+      "action": "M",
+      "direction": 3,
+      "source": "APPROVED_D3_F01",
+      "w": 38,
+      "h": 57,
+      "x": -8,
+      "y": -21,
+      "sha256": "221d885e4df0aa8ce304881d8e24de79cbf473f260d40814cfa24de5e147aeab"
+    },
+    {
+      "frameId": 9068,
+      "action": "M",
+      "direction": 3,
+      "source": [
+        2,
+        12
+      ],
+      "w": 31,
+      "h": 58,
+      "x": -5,
+      "y": -22,
+      "sha256": "b1c27d4dad896a16a91ee75ed94bbfec338b3eede32608817f548865b27f5063"
+    },
+    {
+      "frameId": 9069,
+      "action": "M",
+      "direction": 3,
+      "source": [
+        3,
+        4
+      ],
+      "w": 30,
+      "h": 56,
+      "x": -4,
+      "y": -20,
+      "sha256": "ca2029833881731f6102706dd192db95d90c185ef898ac991d81ab42b64d5cd1"
+    },
+    {
+      "frameId": 9070,
+      "action": "M",
+      "direction": 3,
+      "source": [
+        3,
+        12
+      ],
+      "w": 32,
+      "h": 55,
+      "x": -5,
+      "y": -19,
+      "sha256": "1e862211a675c27cb953e54889f8e34ff62296e04ecf3e63c7ed39061eaddbd4"
+    },
+    {
+      "frameId": 9071,
+      "action": "M",
+      "direction": 3,
+      "source": [
+        4,
+        4
+      ],
+      "w": 31,
+      "h": 55,
+      "x": -5,
+      "y": -19,
+      "sha256": "607894a6f3003a7d6bd76fe6b35d1c936d8f20f493c26f08451edea5e3066bb3"
+    },
+    {
+      "frameId": 9072,
+      "action": "M",
+      "direction": 3,
+      "source": [
+        4,
+        12
+      ],
+      "w": 31,
+      "h": 57,
+      "x": -5,
+      "y": -21,
+      "sha256": "de5d0265886ba29f031b3115e122bf76f400fd5c0a77de0fc6933f2f9197d04d"
+    },
+    {
+      "frameId": 9206,
+      "action": "G",
+      "direction": 3,
+      "source": [
+        11,
+        4
+      ],
+      "w": 31,
+      "h": 57,
+      "x": -4,
+      "y": -21,
+      "sha256": "96af543de51c68fe476b3877e9f1b91807937a147397d9ccc3c6a408e4815630"
+    },
+    {
+      "frameId": 9207,
+      "action": "G",
+      "direction": 3,
+      "source": [
+        11,
+        12
+      ],
+      "w": 33,
+      "h": 57,
+      "x": -5,
+      "y": -21,
+      "sha256": "970fb7559e8c7a75c65568d022feb7b2533b65462ff7c3ffaf6bc065c61dc4c9"
+    },
+    {
+      "frameId": 9208,
+      "action": "G",
+      "direction": 3,
+      "source": [
+        12,
+        4
+      ],
+      "w": 31,
+      "h": 55,
+      "x": -4,
+      "y": -19,
+      "sha256": "342ab487657f3bd57181d4ad7e9081ee36a09fdd0695ac5e969cdf31bf86ae1d"
+    },
+    {
+      "frameId": 9209,
+      "action": "G",
+      "direction": 3,
+      "source": [
+        12,
+        12
+      ],
+      "w": 32,
+      "h": 56,
+      "x": -4,
+      "y": -20,
+      "sha256": "2212397fa99db42972afee5a43fc352d6248fbcfa6b94e7ea27f9fdf614b9374"
+    },
+    {
+      "frameId": 9210,
+      "action": "G",
+      "direction": 3,
+      "source": [
+        13,
+        4
+      ],
+      "w": 30,
+      "h": 55,
+      "x": -4,
+      "y": -19,
+      "sha256": "cf1b8bf9ee7fc0d15335e72ea3b587ac1988b43f691c19876be5956cd6f0adff"
+    },
+    {
+      "frameId": 9249,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        14,
+        4
+      ],
+      "w": 31,
+      "h": 57,
+      "x": -3,
+      "y": -21,
+      "sha256": "bf0c24b42975df8634104d3e55a398d2f6705fbb118ad8615e4a1394aaa4bc6e"
+    },
+    {
+      "frameId": 9250,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        14,
+        12
+      ],
+      "w": 30,
+      "h": 59,
+      "x": -3,
+      "y": -23,
+      "sha256": "b844f204a83a7c7df33bba83e07254405b194087fdabb069f71250b4db35c96b"
+    },
+    {
+      "frameId": 9251,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        15,
+        4
+      ],
+      "w": 32,
+      "h": 55,
+      "x": -4,
+      "y": -19,
+      "sha256": "d3f4ac648a88fefad9916195676bfb1c355136d65f95276c862b230e0ee95332"
+    },
+    {
+      "frameId": 9252,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        15,
+        12
+      ],
+      "w": 33,
+      "h": 55,
+      "x": -5,
+      "y": -19,
+      "sha256": "ffd80da271554b5207e5cce790497f2aaf11f750c8e7c766c373fb1e7eb5e65e"
+    },
+    {
+      "frameId": 9253,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        16,
+        4
+      ],
+      "w": 29,
+      "h": 57,
+      "x": -3,
+      "y": -21,
+      "sha256": "6c71910337cff82eded698d16d8a4dca99c45a9c0da0227e39f6da94646a97fc"
+    },
+    {
+      "frameId": 9254,
+      "action": "GM",
+      "direction": 3,
+      "source": [
+        16,
+        12
+      ],
+      "w": 34,
+      "h": 56,
+      "x": -5,
+      "y": -20,
+      "sha256": "e55552b1c1b827137fce3d44796e1213b0b6420b26beb8ff9acb0487ed5f7ff5"
+    }
+  ]
+}

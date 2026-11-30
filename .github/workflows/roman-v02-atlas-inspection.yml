@@ -1,0 +1,26 @@
+name: Roman V02 atlas visual inspection
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: atlas-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install pillow
+      - name: Inspect source atlas and create labeled contact sheets
+        run: |
+          python tools/inspect_roman_v02_atlas.py
+          python tools/curate_roman_v02_candidate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: roman-atlas-inspection
+          path: mod/roman-atlas-v02-study/inspection
