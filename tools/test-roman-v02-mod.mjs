@@ -69,6 +69,13 @@ async function test(v02){
     await page.waitForTimeout(1600);
     await page.screenshot({path:'mod/roman-v02-preview/roman-starter-fort-selected.jpg',
                            type:'jpeg',quality:76,fullPage:false});
+    // The fort interface shows a king garrisoned and a mobilize/exit icon in
+    // the lower-right corner (native canvas roughly 761,529).
+    const mobilize=cpoint(762,529);
+    await page.mouse.click(mobilize.x,mobilize.y,{delay:80});
+    await page.waitForTimeout(1800);
+    await page.screenshot({path:'mod/roman-v02-preview/roman-mobilize-test.jpg',
+                           type:'jpeg',quality:77,fullPage:false});
   }
   await page.waitForTimeout(5500);
   const fault=await page.locator('#fault').textContent();
