@@ -82,6 +82,17 @@ async function test(v02){
     await page.waitForTimeout(1600);
     await page.screenshot({path:'mod/roman-v02-preview/roman-fort-mobilize-all.jpg',
                            type:'jpeg',quality:77,fullPage:false});
+    // The fort leader portrait is selectable; inspect whether its unit action
+    // can release a soldier to the world (not assumed by this smoke test).
+    const portrait=cpoint(614,342);
+    await page.mouse.click(portrait.x,portrait.y,{delay:90});
+    await page.waitForTimeout(1200);
+    await page.screenshot({path:'mod/roman-v02-preview/roman-king-portrait-selected.jpg',
+                           type:'jpeg',quality:77,fullPage:false});
+    await page.mouse.click(all.x,all.y,{delay:90});
+    await page.waitForTimeout(2200);
+    await page.screenshot({path:'mod/roman-v02-preview/roman-after-king-sortie.jpg',
+                           type:'jpeg',quality:77,fullPage:false});
   }
   await page.waitForTimeout(5500);
   const fault=await page.locator('#fault').textContent();
