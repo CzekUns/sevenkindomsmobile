@@ -51,7 +51,9 @@ async function test(v02){
   assert(rect);
   const cpoint=(x,y)=>({x:rect.x+x/800*rect.width,y:rect.y+y/600*rect.height});
   let stage=0;
-  for(const [x,y] of [[420,230],[420,285],[270,560]]){
+  // Step 3 is the ROMAN nationality button on the New Game configuration:
+  // screenshot position 675,430 on 1280x960 -> native canvas 422,269.
+  for(const [x,y] of [[420,230],[420,285],[422,269],[270,560]]){
     const p=cpoint(x,y);
     await page.mouse.click(p.x,p.y,{delay:80});
     await page.waitForTimeout(1150);
