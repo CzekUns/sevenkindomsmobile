@@ -1,0 +1,67 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+const root='http://127.0.0.1:8765/mod/';
+const civs=['ROMAN','CELT','SAMNITE','ETRUSCAN','MONGOL','IBERIAN','BABYLON','CARTHAGE'];
+const gods=['JUPITER','CERNUNNO','MAMERTE','TINIA','TENGRI','NETON','MARDUK','BAAL_HAM'];
+const browser=await chromium.launch({headless:true,channel:'chrome',
+  args:['--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader']});
+const gamePaths=(v02)=>[
+ ['/data/RESOURCE/STD.SET',v02?'mod/roman-v02-preview/STD.SET':'mod/god-shadow-candidate/STD.SET'],
+ ...civs.map(n=>['/data/SPRITE/'+n+'.SPR',
+   v02&&n==='ROMAN'?'mod/roman-v02-preview/ROMAN.SPR':
+      'mod/sprite-restoration-candidate/'+n+'.SPR']),
+ ...gods.map(n=>['/data/SPRITE/'+n+'.SPR','mod/god-shadow-candidate/'+n+'.SPR'])
+];
+async function test(v02){
+ const page=await browser.newPage({viewport:{width:1280,height:960}});
+ const errors=[];
+ page.on('pageerror',e=>errors.push(String(e)));
+ page.on('requestfailed',r=>errors.push('NETWORK '+r.url()+' '+r.failure()?.errorText));
+ try{
+  await page.goto(root+(v02?'?roman_v02=1':''),{waitUntil:'domcontentloaded',timeout:120000});
+  await page.waitForFunction(()=>!document.getElementById('start').hidden,{timeout:180000});
+  assert.equal(await page.locator('#romanV02Banner').isVisible(),v02,
+     'V02 preview must be visibly labeled, standard MOD not labeled');
+  await page.evaluate(()=>{document.documentElement.requestFullscreen=()=>Promise.resolve()});
+  await page.locator('#start').click();
+  await page.waitForFunction(()=>['installed','error'].includes(
+      window.SevenKingdomsRestoredWalk?.status),{timeout:100000});
+  const state=await page.evaluate(()=>window.SevenKingdomsRestoredWalk);
+  assert.equal(state.status,'installed',JSON.stringify(state));
+  assert.equal(state.romanAtlasV02,v02);
+  assert.equal(state.loaded,17);
+  for(const [target,file] of gamePaths(v02)){
+   const raw=fs.readFileSync(file);
+   const expected=crypto.createHash('sha256').update(raw).digest('hex');
+   const actual=await page.evaluate(async p=>{
+     const x=Module.FS.readFile(p);
+     const digest=await crypto.subtle.digest('SHA-256',x);
+     return Array.from(new Uint8Array(digest),c=>c.toString(16).padStart(2,'0')).join('');
+   },target);
+   assert.equal(actual,expected,'VFS SHA256 mismatch '+file);
+  }
+  // Start game by existing smoke-tested menu route; this does not assert that
+  // a Roman soldier happened to spawn. Actual human Roman selection is still
+  // a required visual-review step.
+  const rect=await page.locator('#canvas').boundingBox();
+  assert(rect);
+  const cpoint=(x,y)=>({x:rect.x+x/800*rect.width,y:rect.y+y/600*rect.height});
+  for(const [x,y] of [[420,230],[420,285],[270,560]]){
+    const p=cpoint(x,y);
+    await page.mouse.click(p.x,p.y,{delay:80});
+    await page.waitForTimeout(1150);
+  }
+  await page.waitForTimeout(9000);
+  const fault=await page.locator('#fault').textContent();
+  assert.equal(fault?.trim(),'');
+  assert.deepEqual(errors,[]);
+  if(v02) await page.screenshot({path:'mod/roman-v02-preview/runtime-map-preview.jpg',
+                                   type:'jpeg',quality:78,fullPage:false});
+  console.log('ROMAN_V02_MOD_SMOKE_PASS',JSON.stringify({
+    mode:v02?'opt-in V02':'normal MOD',files:17,metadata:'SFRAME+SPR loaded',gameFaults:0
+  }));
+ }finally{await page.close();}
+}
+try{await test(false);await test(true);}finally{await browser.close();}
