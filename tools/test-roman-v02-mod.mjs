@@ -60,7 +60,17 @@ async function test(v02){
     if(v02) await page.screenshot({path:'mod/roman-v02-preview/flow-'+(++stage)+'-click.jpg',
                                    type:'jpeg',quality:68,fullPage:false});
   }
-  await page.waitForTimeout(9000);
+  await page.waitForTimeout(3500);
+  if(v02) {
+    // The small starter fort lies east of the Roman village (visible in the
+    // selected Roman starting game). Inspect its garrison/recruit controls.
+    const fort=cpoint(520,356);
+    await page.mouse.click(fort.x,fort.y,{delay:80});
+    await page.waitForTimeout(1600);
+    await page.screenshot({path:'mod/roman-v02-preview/roman-starter-fort-selected.jpg',
+                           type:'jpeg',quality:76,fullPage:false});
+  }
+  await page.waitForTimeout(5500);
   const fault=await page.locator('#fault').textContent();
   assert.equal(fault?.trim(),'');
   assert.deepEqual(errors,[]);
