@@ -1,0 +1,1122 @@
+{
+  "R1C1": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 777,
+    "bbox": [
+      25,
+      14,
+      56,
+      70
+    ],
+    "size": [
+      31,
+      56
+    ],
+    "teamIndexPixels": 107
+  },
+  "R1C2": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 743,
+    "bbox": [
+      25,
+      16,
+      59,
+      72
+    ],
+    "size": [
+      34,
+      56
+    ],
+    "teamIndexPixels": 80
+  },
+  "R1C3": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 669,
+    "bbox": [
+      22,
+      15,
+      61,
+      71
+    ],
+    "size": [
+      39,
+      56
+    ],
+    "teamIndexPixels": 63
+  },
+  "R1C4": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 792,
+    "bbox": [
+      24,
+      15,
+      54,
+      72
+    ],
+    "size": [
+      30,
+      57
+    ],
+    "teamIndexPixels": 104
+  },
+  "R1C5": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 891,
+    "bbox": [
+      23,
+      15,
+      59,
+      71
+    ],
+    "size": [
+      36,
+      56
+    ],
+    "teamIndexPixels": 95
+  },
+  "R1C6": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 706,
+    "bbox": [
+      25,
+      15,
+      52,
+      71
+    ],
+    "size": [
+      27,
+      56
+    ],
+    "teamIndexPixels": 50
+  },
+  "R1C7": {
+    "background": [
+      49,
+      51,
+      49
+    ],
+    "components": 1,
+    "foreground": 749,
+    "bbox": [
+      14,
+      16,
+      55,
+      70
+    ],
+    "size": [
+      41,
+      54
+    ],
+    "teamIndexPixels": 67
+  },
+  "R1C8": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 807,
+    "bbox": [
+      21,
+      15,
+      50,
+      70
+    ],
+    "size": [
+      29,
+      55
+    ],
+    "teamIndexPixels": 159
+  },
+  "R2C1": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 764,
+    "bbox": [
+      25,
+      16,
+      55,
+      71
+    ],
+    "size": [
+      30,
+      55
+    ],
+    "teamIndexPixels": 80
+  },
+  "R2C2": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 754,
+    "bbox": [
+      25,
+      18,
+      59,
+      73
+    ],
+    "size": [
+      34,
+      55
+    ],
+    "teamIndexPixels": 78
+  },
+  "R2C3": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 661,
+    "bbox": [
+      22,
+      16,
+      62,
+      71
+    ],
+    "size": [
+      40,
+      55
+    ],
+    "teamIndexPixels": 67
+  },
+  "R2C4": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 746,
+    "bbox": [
+      25,
+      15,
+      55,
+      72
+    ],
+    "size": [
+      30,
+      57
+    ],
+    "teamIndexPixels": 87
+  },
+  "R2C5": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 862,
+    "bbox": [
+      23,
+      15,
+      56,
+      71
+    ],
+    "size": [
+      33,
+      56
+    ],
+    "teamIndexPixels": 81
+  },
+  "R2C6": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 675,
+    "bbox": [
+      25,
+      16,
+      52,
+      72
+    ],
+    "size": [
+      27,
+      56
+    ],
+    "teamIndexPixels": 59
+  },
+  "R2C7": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 803,
+    "bbox": [
+      13,
+      18,
+      55,
+      69
+    ],
+    "size": [
+      42,
+      51
+    ],
+    "teamIndexPixels": 76
+  },
+  "R2C8": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 721,
+    "bbox": [
+      20,
+      17,
+      50,
+      72
+    ],
+    "size": [
+      30,
+      55
+    ],
+    "teamIndexPixels": 121
+  },
+  "R2C9": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 782,
+    "bbox": [
+      25,
+      14,
+      55,
+      71
+    ],
+    "size": [
+      30,
+      57
+    ],
+    "teamIndexPixels": 88
+  },
+  "R2C10": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 758,
+    "bbox": [
+      25,
+      18,
+      60,
+      73
+    ],
+    "size": [
+      35,
+      55
+    ],
+    "teamIndexPixels": 79
+  },
+  "R2C11": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 628,
+    "bbox": [
+      23,
+      17,
+      63,
+      71
+    ],
+    "size": [
+      40,
+      54
+    ],
+    "teamIndexPixels": 65
+  },
+  "R2C12": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 759,
+    "bbox": [
+      25,
+      15,
+      56,
+      73
+    ],
+    "size": [
+      31,
+      58
+    ],
+    "teamIndexPixels": 114
+  },
+  "R2C13": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 841,
+    "bbox": [
+      25,
+      15,
+      58,
+      71
+    ],
+    "size": [
+      33,
+      56
+    ],
+    "teamIndexPixels": 93
+  },
+  "R2C14": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 668,
+    "bbox": [
+      25,
+      15,
+      52,
+      72
+    ],
+    "size": [
+      27,
+      57
+    ],
+    "teamIndexPixels": 63
+  },
+  "R2C15": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 767,
+    "bbox": [
+      14,
+      17,
+      55,
+      69
+    ],
+    "size": [
+      41,
+      52
+    ],
+    "teamIndexPixels": 75
+  },
+  "R2C16": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 715,
+    "bbox": [
+      20,
+      17,
+      49,
+      71
+    ],
+    "size": [
+      29,
+      54
+    ],
+    "teamIndexPixels": 116
+  },
+  "R3C1": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 809,
+    "bbox": [
+      25,
+      12,
+      56,
+      68
+    ],
+    "size": [
+      31,
+      56
+    ],
+    "teamIndexPixels": 95
+  },
+  "R3C2": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 4,
+    "foreground": 664,
+    "bbox": [
+      25,
+      15,
+      61,
+      70
+    ],
+    "size": [
+      36,
+      55
+    ],
+    "teamIndexPixels": 72
+  },
+  "R3C3": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 675,
+    "bbox": [
+      22,
+      13,
+      63,
+      68
+    ],
+    "size": [
+      41,
+      55
+    ],
+    "teamIndexPixels": 85
+  },
+  "R3C4": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 708,
+    "bbox": [
+      25,
+      13,
+      55,
+      69
+    ],
+    "size": [
+      30,
+      56
+    ],
+    "teamIndexPixels": 97
+  },
+  "R3C5": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 900,
+    "bbox": [
+      23,
+      12,
+      56,
+      69
+    ],
+    "size": [
+      33,
+      57
+    ],
+    "teamIndexPixels": 100
+  },
+  "R3C6": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 742,
+    "bbox": [
+      23,
+      14,
+      53,
+      68
+    ],
+    "size": [
+      30,
+      54
+    ],
+    "teamIndexPixels": 65
+  },
+  "R3C7": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 824,
+    "bbox": [
+      13,
+      14,
+      56,
+      67
+    ],
+    "size": [
+      43,
+      53
+    ],
+    "teamIndexPixels": 68
+  },
+  "R3C8": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 809,
+    "bbox": [
+      21,
+      13,
+      50,
+      69
+    ],
+    "size": [
+      29,
+      56
+    ],
+    "teamIndexPixels": 137
+  },
+  "R3C9": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 808,
+    "bbox": [
+      24,
+      12,
+      55,
+      69
+    ],
+    "size": [
+      31,
+      57
+    ],
+    "teamIndexPixels": 97
+  },
+  "R3C10": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 4,
+    "foreground": 704,
+    "bbox": [
+      24,
+      14,
+      61,
+      69
+    ],
+    "size": [
+      37,
+      55
+    ],
+    "teamIndexPixels": 78
+  },
+  "R3C11": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 711,
+    "bbox": [
+      22,
+      13,
+      63,
+      68
+    ],
+    "size": [
+      41,
+      55
+    ],
+    "teamIndexPixels": 82
+  },
+  "R3C12": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 704,
+    "bbox": [
+      24,
+      13,
+      56,
+      68
+    ],
+    "size": [
+      32,
+      55
+    ],
+    "teamIndexPixels": 99
+  },
+  "R3C13": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 889,
+    "bbox": [
+      25,
+      12,
+      58,
+      69
+    ],
+    "size": [
+      33,
+      57
+    ],
+    "teamIndexPixels": 94
+  },
+  "R3C14": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 727,
+    "bbox": [
+      25,
+      14,
+      53,
+      68
+    ],
+    "size": [
+      28,
+      54
+    ],
+    "teamIndexPixels": 57
+  },
+  "R3C15": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 771,
+    "bbox": [
+      13,
+      14,
+      55,
+      68
+    ],
+    "size": [
+      42,
+      54
+    ],
+    "teamIndexPixels": 79
+  },
+  "R3C16": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 838,
+    "bbox": [
+      21,
+      12,
+      52,
+      68
+    ],
+    "size": [
+      31,
+      56
+    ],
+    "teamIndexPixels": 149
+  },
+  "R4C1": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 4,
+    "foreground": 761,
+    "bbox": [
+      24,
+      12,
+      55,
+      67
+    ],
+    "size": [
+      31,
+      55
+    ],
+    "teamIndexPixels": 84
+  },
+  "R4C2": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 785,
+    "bbox": [
+      23,
+      15,
+      61,
+      69
+    ],
+    "size": [
+      38,
+      54
+    ],
+    "teamIndexPixels": 79
+  },
+  "R4C3": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 679,
+    "bbox": [
+      23,
+      15,
+      63,
+      68
+    ],
+    "size": [
+      40,
+      53
+    ],
+    "teamIndexPixels": 76
+  },
+  "R4C4": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 2,
+    "foreground": 697,
+    "bbox": [
+      24,
+      14,
+      55,
+      69
+    ],
+    "size": [
+      31,
+      55
+    ],
+    "teamIndexPixels": 101
+  },
+  "R4C5": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 5,
+    "foreground": 794,
+    "bbox": [
+      23,
+      13,
+      59,
+      69
+    ],
+    "size": [
+      36,
+      56
+    ],
+    "teamIndexPixels": 80
+  },
+  "R4C6": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 3,
+    "foreground": 743,
+    "bbox": [
+      24,
+      14,
+      53,
+      68
+    ],
+    "size": [
+      29,
+      54
+    ],
+    "teamIndexPixels": 78
+  },
+  "R4C7": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 784,
+    "bbox": [
+      13,
+      15,
+      55,
+      68
+    ],
+    "size": [
+      42,
+      53
+    ],
+    "teamIndexPixels": 66
+  },
+  "R4C8": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 4,
+    "foreground": 788,
+    "bbox": [
+      22,
+      13,
+      52,
+      68
+    ],
+    "size": [
+      30,
+      55
+    ],
+    "teamIndexPixels": 158
+  },
+  "R4C9": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 788,
+    "bbox": [
+      24,
+      12,
+      55,
+      68
+    ],
+    "size": [
+      31,
+      56
+    ],
+    "teamIndexPixels": 84
+  },
+  "R4C10": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 749,
+    "bbox": [
+      24,
+      15,
+      61,
+      70
+    ],
+    "size": [
+      37,
+      55
+    ],
+    "teamIndexPixels": 78
+  },
+  "R4C11": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 722,
+    "bbox": [
+      23,
+      14,
+      63,
+      68
+    ],
+    "size": [
+      40,
+      54
+    ],
+    "teamIndexPixels": 69
+  },
+  "R4C12": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 1,
+    "foreground": 741,
+    "bbox": [
+      25,
+      12,
+      56,
+      69
+    ],
+    "size": [
+      31,
+      57
+    ],
+    "teamIndexPixels": 107
+  },
+  "R4C13": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 2,
+    "foreground": 802,
+    "bbox": [
+      26,
+      13,
+      59,
+      69
+    ],
+    "size": [
+      33,
+      56
+    ],
+    "teamIndexPixels": 98
+  },
+  "R4C14": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 652,
+    "bbox": [
+      27,
+      13,
+      53,
+      69
+    ],
+    "size": [
+      26,
+      56
+    ],
+    "teamIndexPixels": 53
+  },
+  "R4C15": {
+    "background": [
+      49,
+      51,
+      50
+    ],
+    "components": 3,
+    "foreground": 723,
+    "bbox": [
+      15,
+      14,
+      55,
+      67
+    ],
+    "size": [
+      40,
+      53
+    ],
+    "teamIndexPixels": 66
+  },
+  "R4C16": {
+    "background": [
+      49,
+      52,
+      50
+    ],
+    "components": 1,
+    "foreground": 803,
+    "bbox": [
+      20,
+      12,
+      50,
+      68
+    ],
+    "size": [
+      30,
+      56
+    ],
+    "teamIndexPixels": 117
+  }
+}
