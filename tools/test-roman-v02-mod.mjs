@@ -76,6 +76,12 @@ async function test(v02){
     await page.waitForTimeout(1800);
     await page.screenshot({path:'mod/roman-v02-preview/roman-mobilize-test.jpg',
                            type:'jpeg',quality:77,fullPage:false});
+    // A separate leftmost group icon appears to mobilize the fort's troops.
+    const all=cpoint(610,525);
+    await page.mouse.click(all.x,all.y,{delay:90});
+    await page.waitForTimeout(1600);
+    await page.screenshot({path:'mod/roman-v02-preview/roman-fort-mobilize-all.jpg',
+                           type:'jpeg',quality:77,fullPage:false});
   }
   await page.waitForTimeout(5500);
   const fault=await page.locator('#fault').textContent();
