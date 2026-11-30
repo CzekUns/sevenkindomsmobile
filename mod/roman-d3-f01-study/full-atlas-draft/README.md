@@ -1,0 +1,3 @@
+# Full atlas visual draft
+
+User requested full-sheet ImageGen generation for visual review before individual repairs. V02 is the selected review draft, not indexed or engine compatible. Coordinates use rows 1-16 and columns 1-16. Intended arrangement: row 1 idle (columns 1-8), death (9-14); rows 2-4 M; 5-7 A1; 8-10 A2; 11-13 G; 14-16 GM. The generated image does NOT reliably follow the requested cell order: repeated poses, weak rear orientation and phase differences, unrequested filled cells. Each cell requires individual review before it can be assigned to SFRAME. No native SPR generated from this draft. V01 is retained because its transparency contains artifacts.
