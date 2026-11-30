@@ -1,10 +1,8 @@
 name: Roman V02 atlas visual inspection
 on:
-  push:
-    branches: [feat/roman-atlas-v02-playtest]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: atlas-review-${{ github.ref }}
   cancel-in-progress: true
@@ -26,10 +24,3 @@ jobs:
         with:
           name: roman-atlas-inspection
           path: mod/roman-atlas-v02-study/inspection
-      - name: Save review previews to branch only
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mod/roman-atlas-v02-study/inspection mod/roman-atlas-v02-study/candidates
-          git diff --cached --quiet || git commit -m "art(roman): V02 contact-sheet diagnostics [skip ci]"
-          git push origin HEAD:$GITHUB_REF_NAME
