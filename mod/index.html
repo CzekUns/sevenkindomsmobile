@@ -40,6 +40,10 @@
 <div id="loading">
   <h1>Seven Kingdoms · MOD</h1>
   <p id="romanTestBanner" hidden style="color:#f4d58d;font-weight:bold">⚔ ROMANI · PROVA NUOVE CAMMINATE OBLIQUE</p>
+  <p id="romanV02Banner" hidden style="color:#e6c374;font-weight:700;max-width:340px;margin:auto">
+    ⚔ ROMANO V02 · ATLANTE SPERIMENTALE
+    <small style="display:block;font-weight:400">25 fotogrammi montati: fermo nelle 8 direzioni, sud-est in camminata e guardia. Altri movimenti originali.</small>
+  </p>
   <p id="status">Scarico i dati di gioco (circa 115 MB la prima volta)…</p>
   <div id="bar"><i id="barFill"></i></div>
   <button id="start" hidden>Gioca</button>
@@ -49,7 +53,9 @@
 </div>
 <script>
 var MOD_DATA = ["RESOURCE.data", "SPRITE.data"];
-if (new URLSearchParams(window.location.search).get('roman_test') === '1') {
+if (new URLSearchParams(window.location.search).get('roman_v02') === '1') {
+  document.getElementById('romanV02Banner').hidden = false;
+} else if (new URLSearchParams(window.location.search).get('roman_test') === '1') {
   document.getElementById('romanTestBanner').hidden = false;
 }
 // Browser build of Seven Kingdoms: Ancient Adversaries (GPL-2.0, 7kfans / Enlight).
@@ -284,7 +290,7 @@ ready.then(function(){
 <script src="../mobile-news.js"></script>
 <script src="spawn-fix.js"></script>
 <script src="university-faction-roof.js"></script>
-<script src="walk-restoration.js?v=roman-test-20261028"></script>
+<script src="walk-restoration.js?v=roman-v02-20261130"></script>
 <script src="../data/ENCYC.js"></script>
 <script src="../data/ENCYC2.js"></script>
 <script src="../data/IMAGE.js"></script>
