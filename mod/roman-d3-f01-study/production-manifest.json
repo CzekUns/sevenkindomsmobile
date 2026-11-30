@@ -1,0 +1,3815 @@
+{
+  "source_repository": "CzekUns/sevenkindomsmobile",
+  "current_native_frame_count": 238,
+  "candidate_frame_count": 1,
+  "frames": [
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9049,
+      "current_size": [
+        27,
+        48
+      ],
+      "current_offset": [
+        -3,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9050,
+      "current_size": [
+        28,
+        48
+      ],
+      "current_offset": [
+        -4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9051,
+      "current_size": [
+        27,
+        48
+      ],
+      "current_offset": [
+        -3,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9052,
+      "current_size": [
+        27,
+        48
+      ],
+      "current_offset": [
+        -3,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9053,
+      "current_size": [
+        28,
+        48
+      ],
+      "current_offset": [
+        -4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 0,
+      "frame": 6,
+      "current_sframe": 9054,
+      "current_size": [
+        27,
+        48
+      ],
+      "current_offset": [
+        -3,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9055,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        11,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 2,
+      "current_sframe": 9056,
+      "current_size": [
+        26,
+        47
+      ],
+      "current_offset": [
+        12,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 3,
+      "current_sframe": 9057,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        11,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 4,
+      "current_sframe": 9058,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        11,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 5,
+      "current_sframe": 9059,
+      "current_size": [
+        26,
+        47
+      ],
+      "current_offset": [
+        12,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 1,
+      "frame": 6,
+      "current_sframe": 9060,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        11,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9061,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -6,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 2,
+      "current_sframe": 9062,
+      "current_size": [
+        28,
+        52
+      ],
+      "current_offset": [
+        -4,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 3,
+      "current_sframe": 9063,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -6,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 4,
+      "current_sframe": 9064,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -6,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 5,
+      "current_sframe": 9065,
+      "current_size": [
+        28,
+        52
+      ],
+      "current_offset": [
+        -4,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 2,
+      "frame": 6,
+      "current_sframe": 9066,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -6,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9067,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "aesthetically_approved_only",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 2,
+      "current_sframe": 9068,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 3,
+      "current_sframe": 9069,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 4,
+      "current_sframe": 9070,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 5,
+      "current_sframe": 9071,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 3,
+      "frame": 6,
+      "current_sframe": 9072,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9073,
+      "current_size": [
+        29,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 2,
+      "current_sframe": 9074,
+      "current_size": [
+        29,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 3,
+      "current_sframe": 9075,
+      "current_size": [
+        28,
+        54
+      ],
+      "current_offset": [
+        -2,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 4,
+      "current_sframe": 9076,
+      "current_size": [
+        28,
+        54
+      ],
+      "current_offset": [
+        -2,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 5,
+      "current_sframe": 9077,
+      "current_size": [
+        29,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 4,
+      "frame": 6,
+      "current_sframe": 9078,
+      "current_size": [
+        29,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9079,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 2,
+      "current_sframe": 9080,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 3,
+      "current_sframe": 9081,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 4,
+      "current_sframe": 9082,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 5,
+      "current_sframe": 9083,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 5,
+      "frame": 6,
+      "current_sframe": 9084,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9085,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        7,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 2,
+      "current_sframe": 9086,
+      "current_size": [
+        28,
+        52
+      ],
+      "current_offset": [
+        9,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 3,
+      "current_sframe": 9087,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        7,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 4,
+      "current_sframe": 9088,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        7,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 5,
+      "current_sframe": 9089,
+      "current_size": [
+        28,
+        52
+      ],
+      "current_offset": [
+        9,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 6,
+      "frame": 6,
+      "current_sframe": 9090,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        7,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9091,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        -7,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 2,
+      "current_sframe": 9092,
+      "current_size": [
+        26,
+        47
+      ],
+      "current_offset": [
+        -5,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 3,
+      "current_sframe": 9093,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        -7,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 4,
+      "current_sframe": 9094,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        -7,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 5,
+      "current_sframe": 9095,
+      "current_size": [
+        26,
+        47
+      ],
+      "current_offset": [
+        -5,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "M",
+      "direction": 7,
+      "frame": 6,
+      "current_sframe": 9096,
+      "current_size": [
+        29,
+        47
+      ],
+      "current_offset": [
+        -7,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9097,
+      "current_size": [
+        47,
+        65
+      ],
+      "current_offset": [
+        -20,
+        -33
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9098,
+      "current_size": [
+        22,
+        50
+      ],
+      "current_offset": [
+        -10,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9099,
+      "current_size": [
+        40,
+        62
+      ],
+      "current_offset": [
+        -15,
+        -30
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9100,
+      "current_size": [
+        57,
+        73
+      ],
+      "current_offset": [
+        -27,
+        -41
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9101,
+      "current_size": [
+        40,
+        64
+      ],
+      "current_offset": [
+        -20,
+        -32
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9102,
+      "current_size": [
+        30,
+        49
+      ],
+      "current_offset": [
+        7,
+        -24
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 1,
+      "frame": 2,
+      "current_sframe": 9103,
+      "current_size": [
+        23,
+        48
+      ],
+      "current_offset": [
+        0,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 1,
+      "frame": 3,
+      "current_sframe": 9104,
+      "current_size": [
+        36,
+        48
+      ],
+      "current_offset": [
+        14,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 1,
+      "frame": 4,
+      "current_sframe": 9105,
+      "current_size": [
+        56,
+        69
+      ],
+      "current_offset": [
+        2,
+        -44
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 1,
+      "frame": 5,
+      "current_sframe": 9106,
+      "current_size": [
+        32,
+        58
+      ],
+      "current_offset": [
+        5,
+        -33
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9107,
+      "current_size": [
+        36,
+        58
+      ],
+      "current_offset": [
+        -5,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 2,
+      "frame": 2,
+      "current_sframe": 9108,
+      "current_size": [
+        34,
+        59
+      ],
+      "current_offset": [
+        5,
+        -26
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 2,
+      "frame": 3,
+      "current_sframe": 9109,
+      "current_size": [
+        39,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 2,
+      "frame": 4,
+      "current_sframe": 9110,
+      "current_size": [
+        53,
+        64
+      ],
+      "current_offset": [
+        -20,
+        -31
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 2,
+      "frame": 5,
+      "current_sframe": 9111,
+      "current_size": [
+        36,
+        53
+      ],
+      "current_offset": [
+        -8,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9112,
+      "current_size": [
+        44,
+        59
+      ],
+      "current_offset": [
+        -15,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 3,
+      "frame": 2,
+      "current_sframe": 9113,
+      "current_size": [
+        44,
+        75
+      ],
+      "current_offset": [
+        -11,
+        -33
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 3,
+      "frame": 3,
+      "current_sframe": 9114,
+      "current_size": [
+        44,
+        65
+      ],
+      "current_offset": [
+        -4,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 3,
+      "frame": 4,
+      "current_sframe": 9115,
+      "current_size": [
+        44,
+        55
+      ],
+      "current_offset": [
+        6,
+        -13
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 3,
+      "frame": 5,
+      "current_sframe": 9116,
+      "current_size": [
+        44,
+        71
+      ],
+      "current_offset": [
+        17,
+        -29
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9117,
+      "current_size": [
+        33,
+        59
+      ],
+      "current_offset": [
+        -15,
+        -15
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 4,
+      "frame": 2,
+      "current_sframe": 9118,
+      "current_size": [
+        43,
+        82
+      ],
+      "current_offset": [
+        -21,
+        -38
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 4,
+      "frame": 3,
+      "current_sframe": 9119,
+      "current_size": [
+        35,
+        65
+      ],
+      "current_offset": [
+        -10,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 4,
+      "frame": 4,
+      "current_sframe": 9120,
+      "current_size": [
+        34,
+        50
+      ],
+      "current_offset": [
+        -12,
+        -6
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 4,
+      "frame": 5,
+      "current_sframe": 9121,
+      "current_size": [
+        47,
+        71
+      ],
+      "current_offset": [
+        -23,
+        -27
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9122,
+      "current_size": [
+        44,
+        59
+      ],
+      "current_offset": [
+        4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 5,
+      "frame": 2,
+      "current_sframe": 9123,
+      "current_size": [
+        44,
+        75
+      ],
+      "current_offset": [
+        0,
+        -33
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 5,
+      "frame": 3,
+      "current_sframe": 9124,
+      "current_size": [
+        44,
+        65
+      ],
+      "current_offset": [
+        -7,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 5,
+      "frame": 4,
+      "current_sframe": 9125,
+      "current_size": [
+        44,
+        55
+      ],
+      "current_offset": [
+        -17,
+        -13
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 5,
+      "frame": 5,
+      "current_sframe": 9126,
+      "current_size": [
+        44,
+        71
+      ],
+      "current_offset": [
+        -28,
+        -29
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9127,
+      "current_size": [
+        36,
+        58
+      ],
+      "current_offset": [
+        2,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 6,
+      "frame": 2,
+      "current_sframe": 9128,
+      "current_size": [
+        34,
+        59
+      ],
+      "current_offset": [
+        -6,
+        -26
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 6,
+      "frame": 3,
+      "current_sframe": 9129,
+      "current_size": [
+        39,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 6,
+      "frame": 4,
+      "current_sframe": 9130,
+      "current_size": [
+        53,
+        64
+      ],
+      "current_offset": [
+        0,
+        -31
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 6,
+      "frame": 5,
+      "current_sframe": 9131,
+      "current_size": [
+        36,
+        53
+      ],
+      "current_offset": [
+        5,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9132,
+      "current_size": [
+        30,
+        49
+      ],
+      "current_offset": [
+        -4,
+        -24
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 7,
+      "frame": 2,
+      "current_sframe": 9133,
+      "current_size": [
+        23,
+        48
+      ],
+      "current_offset": [
+        10,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 7,
+      "frame": 3,
+      "current_sframe": 9134,
+      "current_size": [
+        36,
+        48
+      ],
+      "current_offset": [
+        -17,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 7,
+      "frame": 4,
+      "current_sframe": 9135,
+      "current_size": [
+        56,
+        69
+      ],
+      "current_offset": [
+        -25,
+        -44
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A1",
+      "direction": 7,
+      "frame": 5,
+      "current_sframe": 9136,
+      "current_size": [
+        32,
+        58
+      ],
+      "current_offset": [
+        -4,
+        -33
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9137,
+      "current_size": [
+        31,
+        48
+      ],
+      "current_offset": [
+        -4,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9138,
+      "current_size": [
+        33,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -24
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9139,
+      "current_size": [
+        27,
+        67
+      ],
+      "current_offset": [
+        -6,
+        -37
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9140,
+      "current_size": [
+        39,
+        68
+      ],
+      "current_offset": [
+        -12,
+        -38
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9141,
+      "current_size": [
+        38,
+        71
+      ],
+      "current_offset": [
+        -13,
+        -41
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 0,
+      "frame": 6,
+      "current_sframe": 9142,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -13,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9143,
+      "current_size": [
+        37,
+        50
+      ],
+      "current_offset": [
+        12,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 2,
+      "current_sframe": 9144,
+      "current_size": [
+        37,
+        48
+      ],
+      "current_offset": [
+        13,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 3,
+      "current_sframe": 9145,
+      "current_size": [
+        27,
+        55
+      ],
+      "current_offset": [
+        12,
+        -26
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 4,
+      "current_sframe": 9146,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        13,
+        -27
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 5,
+      "current_sframe": 9147,
+      "current_size": [
+        34,
+        56
+      ],
+      "current_offset": [
+        11,
+        -27
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 1,
+      "frame": 6,
+      "current_sframe": 9148,
+      "current_size": [
+        29,
+        49
+      ],
+      "current_offset": [
+        13,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9149,
+      "current_size": [
+        41,
+        54
+      ],
+      "current_offset": [
+        -11,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 2,
+      "current_sframe": 9150,
+      "current_size": [
+        35,
+        54
+      ],
+      "current_offset": [
+        -8,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 3,
+      "current_sframe": 9151,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 4,
+      "current_sframe": 9152,
+      "current_size": [
+        41,
+        54
+      ],
+      "current_offset": [
+        -9,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 5,
+      "current_sframe": 9153,
+      "current_size": [
+        36,
+        53
+      ],
+      "current_offset": [
+        -7,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 2,
+      "frame": 6,
+      "current_sframe": 9154,
+      "current_size": [
+        31,
+        54
+      ],
+      "current_offset": [
+        -4,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9155,
+      "current_size": [
+        41,
+        53
+      ],
+      "current_offset": [
+        -14,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 2,
+      "current_sframe": 9156,
+      "current_size": [
+        24,
+        54
+      ],
+      "current_offset": [
+        -3,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 3,
+      "current_sframe": 9157,
+      "current_size": [
+        32,
+        56
+      ],
+      "current_offset": [
+        -8,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 4,
+      "current_sframe": 9158,
+      "current_size": [
+        35,
+        56
+      ],
+      "current_offset": [
+        -7,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 5,
+      "current_sframe": 9159,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -7,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 3,
+      "frame": 6,
+      "current_sframe": 9160,
+      "current_size": [
+        33,
+        55
+      ],
+      "current_offset": [
+        -11,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9161,
+      "current_size": [
+        36,
+        51
+      ],
+      "current_offset": [
+        -11,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 2,
+      "current_sframe": 9162,
+      "current_size": [
+        29,
+        48
+      ],
+      "current_offset": [
+        -4,
+        -13
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 3,
+      "current_sframe": 9163,
+      "current_size": [
+        26,
+        50
+      ],
+      "current_offset": [
+        -4,
+        -15
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 4,
+      "current_sframe": 9164,
+      "current_size": [
+        33,
+        51
+      ],
+      "current_offset": [
+        -6,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 5,
+      "current_sframe": 9165,
+      "current_size": [
+        26,
+        50
+      ],
+      "current_offset": [
+        2,
+        -15
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 4,
+      "frame": 6,
+      "current_sframe": 9166,
+      "current_size": [
+        29,
+        50
+      ],
+      "current_offset": [
+        -5,
+        -15
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9167,
+      "current_size": [
+        41,
+        53
+      ],
+      "current_offset": [
+        6,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 2,
+      "current_sframe": 9168,
+      "current_size": [
+        24,
+        54
+      ],
+      "current_offset": [
+        12,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 3,
+      "current_sframe": 9169,
+      "current_size": [
+        32,
+        56
+      ],
+      "current_offset": [
+        9,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 4,
+      "current_sframe": 9170,
+      "current_size": [
+        35,
+        56
+      ],
+      "current_offset": [
+        5,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 5,
+      "current_sframe": 9171,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        10,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 5,
+      "frame": 6,
+      "current_sframe": 9172,
+      "current_size": [
+        33,
+        55
+      ],
+      "current_offset": [
+        11,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9173,
+      "current_size": [
+        41,
+        54
+      ],
+      "current_offset": [
+        3,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 2,
+      "current_sframe": 9174,
+      "current_size": [
+        35,
+        54
+      ],
+      "current_offset": [
+        6,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 3,
+      "current_sframe": 9175,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        6,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 4,
+      "current_sframe": 9176,
+      "current_size": [
+        41,
+        54
+      ],
+      "current_offset": [
+        1,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 5,
+      "current_sframe": 9177,
+      "current_size": [
+        36,
+        53
+      ],
+      "current_offset": [
+        4,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 6,
+      "frame": 6,
+      "current_sframe": 9178,
+      "current_size": [
+        31,
+        54
+      ],
+      "current_offset": [
+        6,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9179,
+      "current_size": [
+        37,
+        50
+      ],
+      "current_offset": [
+        -16,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 2,
+      "current_sframe": 9180,
+      "current_size": [
+        37,
+        48
+      ],
+      "current_offset": [
+        -17,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 3,
+      "current_sframe": 9181,
+      "current_size": [
+        27,
+        55
+      ],
+      "current_offset": [
+        -6,
+        -26
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 4,
+      "current_sframe": 9182,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        -20,
+        -27
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 5,
+      "current_sframe": 9183,
+      "current_size": [
+        34,
+        56
+      ],
+      "current_offset": [
+        -12,
+        -27
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "A2",
+      "direction": 7,
+      "frame": 6,
+      "current_sframe": 9184,
+      "current_size": [
+        29,
+        49
+      ],
+      "current_offset": [
+        -9,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9185,
+      "current_size": [
+        32,
+        53
+      ],
+      "current_offset": [
+        -14,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9186,
+      "current_size": [
+        31,
+        44
+      ],
+      "current_offset": [
+        -7,
+        -14
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9187,
+      "current_size": [
+        51,
+        57
+      ],
+      "current_offset": [
+        5,
+        -4
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9188,
+      "current_size": [
+        91,
+        57
+      ],
+      "current_offset": [
+        -33,
+        -4
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9189,
+      "current_size": [
+        97,
+        57
+      ],
+      "current_offset": [
+        -35,
+        -4
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "D",
+      "direction": 0,
+      "frame": 6,
+      "current_sframe": 9190,
+      "current_size": [
+        99,
+        57
+      ],
+      "current_offset": [
+        -39,
+        -4
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9191,
+      "current_size": [
+        34,
+        52
+      ],
+      "current_offset": [
+        1,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9192,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -14,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9193,
+      "current_size": [
+        33,
+        52
+      ],
+      "current_offset": [
+        -15,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9194,
+      "current_size": [
+        33,
+        52
+      ],
+      "current_offset": [
+        -13,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9195,
+      "current_size": [
+        33,
+        52
+      ],
+      "current_offset": [
+        2,
+        -21
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9196,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 1,
+      "frame": 2,
+      "current_sframe": 9197,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 1,
+      "frame": 3,
+      "current_sframe": 9198,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 1,
+      "frame": 4,
+      "current_sframe": 9199,
+      "current_size": [
+        33,
+        52
+      ],
+      "current_offset": [
+        12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 1,
+      "frame": 5,
+      "current_sframe": 9200,
+      "current_size": [
+        31,
+        52
+      ],
+      "current_offset": [
+        12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9201,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        -2,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 2,
+      "frame": 2,
+      "current_sframe": 9202,
+      "current_size": [
+        33,
+        53
+      ],
+      "current_offset": [
+        0,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 2,
+      "frame": 3,
+      "current_sframe": 9203,
+      "current_size": [
+        32,
+        53
+      ],
+      "current_offset": [
+        -2,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 2,
+      "frame": 4,
+      "current_sframe": 9204,
+      "current_size": [
+        33,
+        53
+      ],
+      "current_offset": [
+        0,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 2,
+      "frame": 5,
+      "current_sframe": 9205,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        -2,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9206,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        -4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 3,
+      "frame": 2,
+      "current_sframe": 9207,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        -3,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 3,
+      "frame": 3,
+      "current_sframe": 9208,
+      "current_size": [
+        30,
+        53
+      ],
+      "current_offset": [
+        -4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 3,
+      "frame": 4,
+      "current_sframe": 9209,
+      "current_size": [
+        29,
+        53
+      ],
+      "current_offset": [
+        -4,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 3,
+      "frame": 5,
+      "current_sframe": 9210,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        -5,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9211,
+      "current_size": [
+        31,
+        51
+      ],
+      "current_offset": [
+        -3,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 4,
+      "frame": 2,
+      "current_sframe": 9212,
+      "current_size": [
+        28,
+        51
+      ],
+      "current_offset": [
+        -13,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 4,
+      "frame": 3,
+      "current_sframe": 9213,
+      "current_size": [
+        32,
+        51
+      ],
+      "current_offset": [
+        1,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 4,
+      "frame": 4,
+      "current_sframe": 9214,
+      "current_size": [
+        31,
+        51
+      ],
+      "current_offset": [
+        0,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 4,
+      "frame": 5,
+      "current_sframe": 9215,
+      "current_size": [
+        31,
+        51
+      ],
+      "current_offset": [
+        -4,
+        -16
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9216,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        6,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 5,
+      "frame": 2,
+      "current_sframe": 9217,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        5,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 5,
+      "frame": 3,
+      "current_sframe": 9218,
+      "current_size": [
+        30,
+        53
+      ],
+      "current_offset": [
+        7,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 5,
+      "frame": 4,
+      "current_sframe": 9219,
+      "current_size": [
+        29,
+        53
+      ],
+      "current_offset": [
+        8,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 5,
+      "frame": 5,
+      "current_sframe": 9220,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        7,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9221,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        4,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 6,
+      "frame": 2,
+      "current_sframe": 9222,
+      "current_size": [
+        33,
+        53
+      ],
+      "current_offset": [
+        0,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 6,
+      "frame": 3,
+      "current_sframe": 9223,
+      "current_size": [
+        32,
+        53
+      ],
+      "current_offset": [
+        3,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 6,
+      "frame": 4,
+      "current_sframe": 9224,
+      "current_size": [
+        33,
+        53
+      ],
+      "current_offset": [
+        0,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 6,
+      "frame": 5,
+      "current_sframe": 9225,
+      "current_size": [
+        31,
+        53
+      ],
+      "current_offset": [
+        4,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9226,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -11,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 7,
+      "frame": 2,
+      "current_sframe": 9227,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -11,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 7,
+      "frame": 3,
+      "current_sframe": 9228,
+      "current_size": [
+        32,
+        52
+      ],
+      "current_offset": [
+        -11,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 7,
+      "frame": 4,
+      "current_sframe": 9229,
+      "current_size": [
+        33,
+        52
+      ],
+      "current_offset": [
+        -12,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "G",
+      "direction": 7,
+      "frame": 5,
+      "current_sframe": 9230,
+      "current_size": [
+        31,
+        52
+      ],
+      "current_offset": [
+        -10,
+        -22
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9231,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 2,
+      "current_sframe": 9232,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 3,
+      "current_sframe": 9233,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 4,
+      "current_sframe": 9234,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 5,
+      "current_sframe": 9235,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 0,
+      "frame": 6,
+      "current_sframe": 9236,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9237,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        12,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 2,
+      "current_sframe": 9238,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        13,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 3,
+      "current_sframe": 9239,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        12,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 4,
+      "current_sframe": 9240,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        12,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 5,
+      "current_sframe": 9241,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        13,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 1,
+      "frame": 6,
+      "current_sframe": 9242,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        12,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9243,
+      "current_size": [
+        38,
+        56
+      ],
+      "current_offset": [
+        -10,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 2,
+      "current_sframe": 9244,
+      "current_size": [
+        28,
+        56
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 3,
+      "current_sframe": 9245,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        -11,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 4,
+      "current_sframe": 9246,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        -11,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 5,
+      "current_sframe": 9247,
+      "current_size": [
+        28,
+        56
+      ],
+      "current_offset": [
+        -5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 2,
+      "frame": 6,
+      "current_sframe": 9248,
+      "current_size": [
+        38,
+        56
+      ],
+      "current_offset": [
+        -10,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9249,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 2,
+      "current_sframe": 9250,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 3,
+      "current_sframe": 9251,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 4,
+      "current_sframe": 9252,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 5,
+      "current_sframe": 9253,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 3,
+      "frame": 6,
+      "current_sframe": 9254,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -3,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9255,
+      "current_size": [
+        32,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 2,
+      "current_sframe": 9256,
+      "current_size": [
+        32,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 3,
+      "current_sframe": 9257,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -4,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 4,
+      "current_sframe": 9258,
+      "current_size": [
+        30,
+        54
+      ],
+      "current_offset": [
+        -4,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 5,
+      "current_sframe": 9259,
+      "current_size": [
+        32,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 4,
+      "frame": 6,
+      "current_sframe": 9260,
+      "current_size": [
+        32,
+        54
+      ],
+      "current_offset": [
+        -5,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9261,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 2,
+      "current_sframe": 9262,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 3,
+      "current_sframe": 9263,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 4,
+      "current_sframe": 9264,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 5,
+      "current_sframe": 9265,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 5,
+      "frame": 6,
+      "current_sframe": 9266,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        6,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9267,
+      "current_size": [
+        38,
+        56
+      ],
+      "current_offset": [
+        5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 2,
+      "current_sframe": 9268,
+      "current_size": [
+        28,
+        56
+      ],
+      "current_offset": [
+        10,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 3,
+      "current_sframe": 9269,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        4,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 4,
+      "current_sframe": 9270,
+      "current_size": [
+        40,
+        56
+      ],
+      "current_offset": [
+        4,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 5,
+      "current_sframe": 9271,
+      "current_size": [
+        28,
+        56
+      ],
+      "current_offset": [
+        10,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 6,
+      "frame": 6,
+      "current_sframe": 9272,
+      "current_size": [
+        38,
+        56
+      ],
+      "current_offset": [
+        5,
+        -23
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9273,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -11,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 2,
+      "current_sframe": 9274,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -10,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 3,
+      "current_sframe": 9275,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -11,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 4,
+      "current_sframe": 9276,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -11,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 5,
+      "current_sframe": 9277,
+      "current_size": [
+        30,
+        55
+      ],
+      "current_offset": [
+        -10,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "GM",
+      "direction": 7,
+      "frame": 6,
+      "current_sframe": 9278,
+      "current_size": [
+        32,
+        55
+      ],
+      "current_offset": [
+        -11,
+        -25
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 0,
+      "frame": 1,
+      "current_sframe": 9280,
+      "current_size": [
+        24,
+        48
+      ],
+      "current_offset": [
+        -2,
+        -17
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 1,
+      "frame": 1,
+      "current_sframe": 9281,
+      "current_size": [
+        23,
+        47
+      ],
+      "current_offset": [
+        14,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 2,
+      "frame": 1,
+      "current_sframe": 9279,
+      "current_size": [
+        20,
+        52
+      ],
+      "current_offset": [
+        0,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 3,
+      "frame": 1,
+      "current_sframe": 9284,
+      "current_size": [
+        27,
+        55
+      ],
+      "current_offset": [
+        -2,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 4,
+      "frame": 1,
+      "current_sframe": 9283,
+      "current_size": [
+        28,
+        54
+      ],
+      "current_offset": [
+        -2,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 5,
+      "frame": 1,
+      "current_sframe": 9285,
+      "current_size": [
+        27,
+        55
+      ],
+      "current_offset": [
+        8,
+        -19
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 6,
+      "frame": 1,
+      "current_sframe": 9286,
+      "current_size": [
+        20,
+        52
+      ],
+      "current_offset": [
+        13,
+        -20
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    },
+    {
+      "action": "S",
+      "direction": 7,
+      "frame": 1,
+      "current_sframe": 9282,
+      "current_size": [
+        23,
+        47
+      ],
+      "current_offset": [
+        -4,
+        -18
+      ],
+      "new_design_status": "unstarted",
+      "engine_tested": false
+    }
+  ]
+}

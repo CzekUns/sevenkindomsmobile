@@ -1,0 +1,3 @@
+# D3/F02 quality gate
+
+The user approved D3/F01 visually. Three ImageGen attempts at D3/F02 were rejected: attempt 1 drops/merges the rear leg; attempt 2 has both legs but drifts in plume, shield, armor and torso relative to F01; attempt 3 changes crest/shield to permanent yellow and blurs with a halo. The indexed F02 attempt-2 is retained for diagnosis only and MUST NOT enter native SPR. Eight-frame approved walk GIF is a gait demonstration of a different large Roman source, not a valid native frame. The Greek original has six frames for D3. Next steps: isolate both approved Roman leg layers, preserve upper body, test rigid transforms and occlusion against Greek/Egyptian F2-F6, then inspect all six frames visually and in motion before extending direction.
