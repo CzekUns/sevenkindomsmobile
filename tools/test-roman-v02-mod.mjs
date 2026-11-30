@@ -45,13 +45,18 @@ async function test(v02){
   // Start game by existing smoke-tested menu route; this does not assert that
   // a Roman soldier happened to spawn. Actual human Roman selection is still
   // a required visual-review step.
+  if(v02) await page.screenshot({path:'mod/roman-v02-preview/flow-0-mainmenu.jpg',
+                                 type:'jpeg',quality:68,fullPage:false});
   const rect=await page.locator('#canvas').boundingBox();
   assert(rect);
   const cpoint=(x,y)=>({x:rect.x+x/800*rect.width,y:rect.y+y/600*rect.height});
+  let stage=0;
   for(const [x,y] of [[420,230],[420,285],[270,560]]){
     const p=cpoint(x,y);
     await page.mouse.click(p.x,p.y,{delay:80});
     await page.waitForTimeout(1150);
+    if(v02) await page.screenshot({path:'mod/roman-v02-preview/flow-'+(++stage)+'-click.jpg',
+                                   type:'jpeg',quality:68,fullPage:false});
   }
   await page.waitForTimeout(9000);
   const fault=await page.locator('#fault').textContent();
