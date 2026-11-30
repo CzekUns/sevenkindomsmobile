@@ -1,0 +1,1 @@
+D3/F01: ImageGen v01 rejected for oversize shield/pose drift; v02 processed as unapproved candidate. Source 38x57 indexed E0–E7; original Greek SFRAME #356 x=3 y=-15. All remaining frames unstarted. Awaiting aesthetic approval. Native SPR integration untested. Mask extraction is automatic and needs pixel-level review.
